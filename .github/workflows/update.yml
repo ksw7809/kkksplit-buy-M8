@@ -1,0 +1,49 @@
+name: Update Market Data
+
+# 자동 실행 시간은 외부 타이머가 맡습니다 (화~토 한국시간 오전 7:30)
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-market
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install --quiet yfinance pandas tzdata
+
+      - name: Fetch market data & send ntfy
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python update_market.py
+
+      - name: Commit & Push market.json
+        run: |
+          if [ ! -f market.json ]; then
+            echo "market.json 없음 — 저장 생략"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add market.json
+          if git diff --cached --quiet; then
+            echo "market.json 변경 없음 — 저장 생략"
+          else
+            git commit -m "chore: update market.json ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
