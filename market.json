@@ -1,92 +1,92 @@
 {
-  "asOf": "2026-12-24",
-  "updatedAt": "2026-12-27 20:24:48 KST",
-  "fx": 1332.78,
-  "fxDate": "2026-12-26",
+  "asOf": "2026-12-28",
+  "updatedAt": "2026-12-29 07:00:43 KST",
+  "fx": 1336.25,
+  "fxDate": "2026-12-24",
   "stocks": {
     "WMT": {
-      "price": 124.71,
+      "price": 124.33,
       "high52": 133.61,
-      "rsi": 52.86,
-      "priceDate": "2026-12-24"
+      "rsi": 51.52,
+      "priceDate": "2026-12-28"
     },
     "PG": {
-      "price": 176.49,
+      "price": 175.35,
       "high52": 177.08,
-      "rsi": 63.37,
-      "priceDate": "2026-12-24"
+      "rsi": 59.17,
+      "priceDate": "2026-12-28"
     },
     "AAPL": {
-      "price": 345.67,
+      "price": 343.76,
       "high52": 358.54,
-      "rsi": 53.08,
-      "priceDate": "2026-12-24"
+      "rsi": 51.01,
+      "priceDate": "2026-12-28"
     },
     "MSFT": {
-      "price": 466.63,
+      "price": 463.73,
       "high52": 554.73,
-      "rsi": 49.79,
-      "priceDate": "2026-12-24"
+      "rsi": 48.45,
+      "priceDate": "2026-12-28"
     },
     "JPM": {
-      "price": 311.5,
+      "price": 311.42,
       "high52": 363.37,
-      "rsi": 48.66,
-      "priceDate": "2026-12-24"
+      "rsi": 48.57,
+      "priceDate": "2026-12-28"
     },
     "LIN": {
-      "price": 508.25,
+      "price": 510.27,
       "high52": 543.18,
-      "rsi": 50.84,
-      "priceDate": "2026-12-24"
+      "rsi": 52.48,
+      "priceDate": "2026-12-28"
     },
     "GOOGL": {
-      "price": 292.91,
+      "price": 290.16,
       "high52": 401.81,
-      "rsi": 56.02,
-      "priceDate": "2026-12-24"
+      "rsi": 53.72,
+      "priceDate": "2026-12-28"
     },
     "AMZN": {
-      "price": 274.21,
+      "price": 274.04,
       "high52": 284.02,
-      "rsi": 63.69,
-      "priceDate": "2026-12-24"
+      "rsi": 63.48,
+      "priceDate": "2026-12-28"
     },
     "AMGN": {
-      "price": 476.44,
+      "price": 474.83,
       "high52": 485.35,
-      "rsi": 56.1,
-      "priceDate": "2026-12-24"
+      "rsi": 54.82,
+      "priceDate": "2026-12-28"
     },
     "V": {
-      "price": 447.41,
+      "price": 447.08,
       "high52": 447.41,
-      "rsi": 66.64,
-      "priceDate": "2026-12-24"
+      "rsi": 66.27,
+      "priceDate": "2026-12-28"
     },
     "BRK-B": {
-      "price": 587.84,
+      "price": 589.19,
       "high52": 592.94,
-      "rsi": 64.18,
-      "priceDate": "2026-12-24"
+      "rsi": 65.01,
+      "priceDate": "2026-12-28"
     },
     "JNJ": {
-      "price": 257.76,
+      "price": 259.13,
       "high52": 284.33,
-      "rsi": 43.15,
-      "priceDate": "2026-12-24"
+      "rsi": 45.6,
+      "priceDate": "2026-12-28"
     },
     "CAT": {
-      "price": 588.78,
+      "price": 586.31,
       "high52": 1060.41,
-      "rsi": 53.77,
-      "priceDate": "2026-12-24"
+      "rsi": 52.93,
+      "priceDate": "2026-12-28"
     },
     "XOM": {
-      "price": 160.16,
+      "price": 161.4,
       "high52": 186.08,
-      "rsi": 52.24,
-      "priceDate": "2026-12-24"
+      "rsi": 54.32,
+      "priceDate": "2026-12-28"
     }
   }
 }
